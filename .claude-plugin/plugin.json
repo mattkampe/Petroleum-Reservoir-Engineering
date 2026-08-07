@@ -1,0 +1,8 @@
+{
+  "name": "petroleum-reservoir-engineering",
+  "description": "Reservoir engineering workflows for Claude Code: pyResToolbox/pyrestoolbox-mcp guidance for PVT, DCA, material balance, nodal analysis, relperm, and brine calculations, plus a reservoir-calculation review agent.",
+  "version": "1.0.0",
+  "author": {
+    "name": "mattkampe"
+  }
+}
